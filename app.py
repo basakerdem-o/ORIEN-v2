@@ -97,6 +97,9 @@ st.markdown(
         background-color: #05060A;
         color: #E2E8F0;
     }
+    [data-testid="stToolbar"] {
+        visibility: hidden;
+    }
     section[data-testid="stSidebar"] {
         background-color: #090D1A;
         border-right: 1px solid #1E2540;
@@ -639,7 +642,7 @@ with st.sidebar:
 
     st.divider()
     st.markdown("#### 🛡️ Yönetişim & AI Mimarisi")
-    report_lang = st.radio("Raporlama Dili", ["TR", "EN"], horizontal=True)
+    report_lang = st.radio("Raporlama Dili", ["TR", "EN"], index=1, horizontal=True)
     pii_masking_enabled = st.toggle("KVKK / GDPR PII Maskeleme", value=True)
     injection_guard_enabled = st.toggle("Prompt Injection Guard", value=True)
 
@@ -805,10 +808,10 @@ with tab1:
                 <div class="exec-card">
                     <h4>🏭 Değerlendirilen 10 İş Modülü</h4>
                     <p style="font-size:0.9rem; line-height:1.6;">
-                        • <strong>Finans & Muhasebe:</strong> Likidite, maliyet/gelir oranı ve marj denetimi<br>
-                        • <strong>Operasyon & Envanter:</strong> Vaka yoğunluğu, tedarik ve süreç sürekliliği<br>
-                        • <strong>İK, Hukuk & Yönetim:</strong> Uyumluluk, iş gücü verimliliği ve yönetişim<br>
-                        • <strong>Pazarlama, Halkla İlişkiler & Ar-Ge:</strong> Müşteri memnuniyeti ve inovasyon
+- <strong>Finans & Muhasebe:</strong> Likidite, maliyet/gelir oranı ve marj denetimi<br>
+- <strong>Operasyon & Envanter:</strong> Vaka yoğunluğu, tedarik ve süreç sürekliliği<br>
+- <strong>İK, Hukuk & Yönetim:</strong> Uyumluluk, iş gücü verimliliği ve yönetişim<br>
+- <strong>Pazarlama, Halkla İlişkiler & Ar-Ge:</strong> Müşteri memnuniyeti ve inovasyon
                     </p>
                 </div>
                 """,
